@@ -1,0 +1,3 @@
+OOP stands foe Object Oriented Programming. 
+It is a paradigm of representing real life entities into code.
+An object contains data ( attributes/ properties ) and Functions ( behaviour / methods)
