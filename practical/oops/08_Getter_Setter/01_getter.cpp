@@ -18,19 +18,17 @@ class Teacher{
     private:
      // This can not be accessed outside but we will use get function by which it can be accessed.
      int salary=6000;
-    public: // This can be assessed anywhere.
+    public: // This can be accessed anywhere.
         string name;
 
     void teaching(){
         cout<< " teacher "<< name <<" is teaching in the class room ";
-        /* name set hi nhi kiya aur teaching bhi call nhi kiya */
+      
 
 
     }
-    void setsalary(int salary){
-        salary = 7000;/* yahn 2 salary ho gay hy ak uper private wala,
-         ek function ke andr wala, yeh line salary = 7000 ko hi 7000 kr rhi hy uper waly ko change nhi kr rhi hy 
-         aisy shadowing bolty hain */
+    void setsalary(int s){
+        salary = s;
 
     }
     int getsalary(){
@@ -44,8 +42,13 @@ class Teacher{
 };
 int main(){
     Teacher t1;
-    t1.salary();/* salary ak variable hy koi function nhi aur
-                wo bhi private hy to ausy bahr sy access nhi kr skty */
+    t1.name = " Ali";
+    t1.teaching();
+    cout << endl;
+
+    t1.setsalary(7000); // first set
+    t1.getsalary(); // then get
+
     return 0;
 
 }
