@@ -1,6 +1,6 @@
 // Definition
 /*  A Getter is a member function used to access or retrive 
-the values of a private data member of a class.
+    the values of a private data member of a class.
 
 ( Means we have written some value in the private access specifier
   of the class so we cant access it directly outside the class or
@@ -9,7 +9,7 @@ the values of a private data member of a class.
   the private and then we can change that value. )*/
 
 // Practical
-
+ 
 #include<iostream>
 #include<iomanip>
 using namespace std;
@@ -46,8 +46,8 @@ int main(){
     t1.teaching();
     cout << endl;
 
-    t1.setsalary(7000); // first set
-    t1.getsalary(); // then get
+    t1.setsalary(7000); // First set
+    t1.getsalary(); // Then get
 
     return 0;
 

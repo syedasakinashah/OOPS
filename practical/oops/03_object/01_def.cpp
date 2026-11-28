@@ -1,6 +1,6 @@
-/*"An object is an instance of a class that holds actual 
-values for the attributes and can perform the functions (methods)
- defined inside the class."*/
+/* An object is an instance of a class that holds actual 
+   values for the attributes and can perform the functions (methods)
+   defined inside the class."*/
 
 // Example
 

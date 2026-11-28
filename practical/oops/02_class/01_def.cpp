@@ -1,8 +1,8 @@
-// A class is a blueprint of object. It contains alll the properties
-//or lets say qualities of the object.
+// A class is a blueprint of object. It contains all the properties
+// or lets say qualities of the object.
 // It is a user defined datatype (means user declare it or crete it 
 // before int main , the class group data member, variabel and function 
-// into a single unit (means into a singlel ( function).
+// into a single unit (means into a single ( function).
 
 
 #include <iostream>
@@ -18,7 +18,7 @@ class Teacher{
         
 
 
-}
+};
 int main(){
     Teacher t1(ali,math);
     return 0;

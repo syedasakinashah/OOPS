@@ -1,19 +1,19 @@
-/* Access specifiers are the keywords in cpp that deine 
+/*  Access specifiers are the keywords in cpp that define 
     the accessibility or visibiity of class member or member function.
-There are three types of access specifiers.
-public: The data member and member function written
-         inside the class can be accessed outside of
-         the class too.
+    There are three types of access specifiers.
+        public: The data member and member function written
+                 inside the class can be accessed outside of
+                 the class too.
 
-private: The data member and member function written
-         inside the class cannot be accessed outside of
-         the class.
+        private: The data member and member function written
+                 inside the class cannot be accessed outside of
+                 the class ( means in int main ).
          
-protected: The data member and member function written
-           inside the class can be accessed inside
-           the class and by its derived class,
-           but cannot be accessed outside of
-           the class directly.( This concept is mosty used in inheritence )
+        protected: The data member and member function written
+                   inside the class can be accessed inside
+                   the class and by its derived class,
+                   but cannot be accessed outside of
+                   the class directly.( This concept is mosty used in inheritence )
 */
 // example
 
@@ -22,20 +22,20 @@ protected: The data member and member function written
 using namespace std;
 class Teacher{
     public:
-        string name; // sab use kr skty hy 
+        string name; // can be accessed outside. 
     private:
-        int password= 1234; // sirf aisi cllass my 
+        int password= 1234; // Can not be assessed outside. 
     protected:
-     /* aisky liya hamyn ak parent and ak chilld clllass chahiya hoti hy kuky just 
-        child hi protected ko use kr skta hy.*/
-        int salary = 5000; // isi class + child class
-    class CollegeTeacher : publllic Teacher{
+     /* For this we need a parent and a child class because
+        only the child can access it.*/
+        int salary = 5000; // parent class + child class
+    class CollegeTeacher : public Teacher{
         public:
         void show(){
             cout << " Name :" << name << endll;
-            // salary protected hy ais liya child use kr skta hy 
+            // Salary is protected so that we can use child. 
             cout << " salary : " << salary  << endl;
-            // password private hy ais liya yhn bhi nhi chaly ga
+            // Password is private so that we cant use it here.
         }
     };
 
@@ -43,11 +43,10 @@ class Teacher{
 };
 int main(){
     CollegeTeacher t1;
-    t1.name = "ali"; // publlic hy ais liya chal gya;
+    t1.name = "ali"; // Its in public thats why useable.
     t1.show();
-    // privt ko set sy change kr skty hain.
-    // pehy meny yhn pr vod function likh diya tha but main my function nhi likha jata
-    //t1.employe(); yeh function protected my liha tha to yeh bahr calll nhi ho skta 
+    // Private can be changed by the set function.
+    
     return 0;
 
 }

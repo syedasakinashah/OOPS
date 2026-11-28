@@ -1,5 +1,6 @@
 /* Member function is a function written inside a class ,
- used to perform specific operations on the data members written inside that class*/
+   used to perform specific operations on the data members 
+   written inside that class*/
 
 #include<iostream>
 #include<iomanip>
