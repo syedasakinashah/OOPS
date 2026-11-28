@@ -15,8 +15,11 @@ class Teacher{
     public:
     int salary = 5000;
 
-    int salary(){
+    // Default constructor ( Teacher(){The body stays empty }) will automaticaly written 
+
+    int salary(){ // Variable is salary also function name is salary too - wrong.
         cout<< " the salary is  "<< salary;
+        // Here is no return , if we dont want to return anything then we should make a void function.
     }
 
 };
