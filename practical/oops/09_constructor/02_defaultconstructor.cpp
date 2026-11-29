@@ -1,22 +1,28 @@
-/* Mistake: A constructor with parameters is a PARAMETERIZED constructor, not a default constructor.
-   A default constructor takes NO parameters (manual or compiler-generated). */
-#include<iostream>
-#include<iomanip> // Mistake: Unused header in this code (clean, not a crash).
+/* Parameterized constructor: A constructor that we write manually with parameters
+   to pass values when an object is created. */
+
+#include <iostream>
+#include <string>
 using namespace std;
 
-class teacher{
-    public:
-    int salary; // Mistake: Uninitialized if not set in constructor; also 'name' member is missing below.
-    teacher(name){ // Mistake: Missing type for 'name' (e.g., string name), missing member assignment, and 'name' is not declared in class.
-        
+class teacher {
+public:
+    string name;
+    int salary;
+
+    // Parameterized constructor: assigns passed values to class members
+    teacher(string teacherName, int teacherSalary) {
+        name = teacherName;
+        salary = teacherSalary;
     }
-    void teaching(){
-        cout<< " the teacher is teaching"<< name ; // Mistake: 'name' is out of scope / undeclared here (and missing #include <string> for std::string).
+
+    void teaching() {
+        cout << "The teacher " << name << " is teaching and salary is " << salary << '\n';
     }
 };
 
-int main(){
-    teacher t1; // Mistake: Fails to compile once a parameterized constructor exists unless a default constructor exists or arguments are passed (e.g., teacher t1("Ali");).
-    t1.teaching; // Mistake: Missing parentheses '()' to actually call the member function: t1.teaching();
+int main() {
+    teacher t1("Sara", 50000); // Passing values into the constructor
+    t1.teaching();             // Calling the member function
     return 0;
 }
