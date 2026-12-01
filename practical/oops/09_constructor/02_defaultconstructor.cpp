@@ -26,4 +26,4 @@ int main() {
     t1.teaching();             // Calling the member function
     return 0;
 }
-////
+///
