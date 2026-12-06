@@ -14,7 +14,10 @@ class Teacher{
     public:
     int salary = 5000;
 
-    // Default constructor ( Teacher(){The body stays empty }) will automaticaly written 
+    // Default constructor is a constructor with the no aguments 
+    Teacher(){
+        
+    }
 
     int earning(){ 
         cout<< " The salary is  "<< salary;
