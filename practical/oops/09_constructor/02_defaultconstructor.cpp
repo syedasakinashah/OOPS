@@ -1,29 +1,31 @@
-/* Parameterized constructor: A constructor that we write manually with parameters
-   to pass values when an object is created. */
-
-#include <iostream>
-#include <string>
+/* Definition: A constructor is a special member function of a class that is 
+            automaticaly called when an object of that class is created it is used to 
+            initialize objects.*/
+/*
+Concept : Means when we create an object in the main function ,
+          a constructor with the same name as the class name is automatically
+          called but it is not showed, just to show that the object is created.
+*/
+// Example :
+#include<iostream>
+#include<iomanip>
 using namespace std;
+class Teacher{
+    public:
+    int salary = 5000;
 
-class teacher {
-public:
-    string name;
-    int salary;
+    // Default constructor ( Teacher(){The body stays empty }) will automaticaly written 
 
-    // Parameterized constructor: assigns passed values to class members
-    teacher(string teacherName, int teacherSalary) {
-        name = teacherName;
-        salary = teacherSalary;
+    int earning(){ 
+        cout<< " The salary is  "<< salary;
+        
+        return 0;
     }
 
-    void teaching() {
-        cout << "The teacher " << name << " is teaching and salary is " << salary << '\n';
-    }
 };
-
-int main() {
-    teacher t1("Sara", 50000); // Passing values into the constructor
-    t1.teaching();             // Calling the member function
+int main(){
+    Teacher t1;
+    t1.earning();
     return 0;
+
 }
-///
